@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.DictionaryExercise" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/navy_800</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/teal_500</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/screen_background</item>
+        <item name="android:windowBackground">@color/screen_background</item>
+        <item name="materialButtonStyle">@style/Widget.DictionaryExercise.Button</item>
+    </style>
+
+    <style name="Theme.DictionaryExercise" parent="Base.Theme.DictionaryExercise" />
+
+    <style name="Widget.DictionaryExercise.Button" parent="Widget.Material3.Button">
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

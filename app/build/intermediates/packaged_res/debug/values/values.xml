@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amber_500">#F59E0B</color>
+    <color name="black">#000000</color>
+    <color name="card_stroke">#D8E1EC</color>
+    <color name="header_gradient_end">#DBEAFE</color>
+    <color name="header_gradient_start">#F7FBFF</color>
+    <color name="header_stroke">#D0DDF7</color>
+    <color name="header_surface">#EAF2FF</color>
+    <color name="info_box">#F8FAFC</color>
+    <color name="launcher_background">#EAF4FF</color>
+    <color name="navy_500">#6B7C93</color>
+    <color name="navy_600">#486581</color>
+    <color name="navy_700">#334E68</color>
+    <color name="navy_800">#1D3557</color>
+    <color name="navy_900">#0F172A</color>
+    <color name="ripple_tint">#2214B8A6</color>
+    <color name="screen_background">#F4F7FB</color>
+    <color name="teal_500">#14B8A6</color>
+    <color name="teal_700">#0F766E</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Dictionary Pro</string>
+    <string name="definition_subtitle">Exact match for \"%1$s\"</string>
+    <string name="definition_title">Definition found</string>
+    <string name="empty_query_message">Please enter a word before searching.</string>
+    <string name="header_description">Search for an exact word in the SQLite dictionary. If there is no exact match, the app suggests words containing your text.</string>
+    <string name="lookup_button">Look up word</string>
+    <string name="lookup_prompt_subtitle">The search box cannot be empty.</string>
+    <string name="lookup_prompt_title">Enter a keyword</string>
+    <string name="no_result_message">There are no entries in the current dictionary matching \"%1$s\".</string>
+    <string name="not_found_subtitle">No exact match or containing words for \"%1$s\"</string>
+    <string name="not_found_title">Nothing found</string>
+    <string name="search_hint">Enter a word to look up</string>
+    <string name="suggestion_list_title">Suggested words</string>
+    <string name="suggestion_subtitle">Here are words containing \"%1$s\"</string>
+    <string name="suggestion_title">No exact match</string>
+    <string name="welcome_hint">Try words such as kotlin, database, android, sqlite, or layout.</string>
+    <string name="welcome_subtitle">Type a word and press the button to query the local SQLite dictionary.</string>
+    <string name="welcome_title">Ready to search</string>
+    <style name="Base.Theme.DictionaryExercise" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/navy_800</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/teal_500</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/screen_background</item>
+        <item name="android:windowBackground">@color/screen_background</item>
+        <item name="materialButtonStyle">@style/Widget.DictionaryExercise.Button</item>
+    </style>
+    <style name="Theme.DictionaryExercise" parent="Base.Theme.DictionaryExercise"/>
+    <style name="Widget.DictionaryExercise.Button" parent="Widget.Material3.Button">
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>
